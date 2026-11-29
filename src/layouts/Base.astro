@@ -55,8 +55,8 @@ const schema = {
 		<title>{title}</title>
 		<meta name="description" content={description} />
 		{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
-		<!-- Un solo favicon (ICO de 16 a 192 px, el logo sobre fondo oscuro cuadrado) en una dirección fija, como pide Google. -->
-		<link rel="icon" href="/favicon.ico" sizes="any" />
+		<!-- Un solo favicon: el logo sin fondo en PNG de 192 px (Google admite PNG; tamaño múltiplo de 48). -->
+		<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
 		<meta name="theme-color" content="#05031C" />
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content={title} />
